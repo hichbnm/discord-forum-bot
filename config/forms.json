@@ -1,0 +1,57 @@
+{
+  "default": {
+    "sheet_id": "1sqh4cDc08NwgNnpqOyyCRNKu7YZ8eq4ky0bFlSDc7D4",
+    "member_role": "member",
+    "unverified_role": "unverified",
+    "confirmation_dm": "Thanks! Your application has been received and your access has been updated.",
+    "start_channel": "start-here",
+    "start_button_label": "Start Application",
+    "welcome_channel": "main-chat",
+    "public_post_answers": true,
+    "questions": [
+      {
+        "label": "What is your Name?",
+        "style": "short",
+        "required": true
+      },
+      {
+        "label": "What is your TikTok handle?",
+        "style": "short",
+        "required": true
+      },
+      {
+        "label": "What is your email address?",
+        "style": "short",
+        "required": true
+      },
+      {
+        "label": "What is your total GMV on TikTok?",
+        "style": "short",
+        "required": true
+      },
+      {
+        "label": "Optional: phone number",
+        "style": "short",
+        "required": false
+      }
+    ]
+  },
+  "guilds": {
+    "1109816252119134328": {
+      "questions": [
+        {
+          "label": "Full Name",
+          "style": "short",
+          "required": true
+        },
+        {
+          "label": "About You",
+          "style": "paragraph",
+          "required": false
+        }
+      ],
+      "confirmation_dm": "hello bro",
+      "dm_template": "🎉 Thanks for filling out the form {user_mention}!       You now have access to {guild_name}’s Discord Server 🥳        Take a look around, say hi in {welcome_channel}, and get ready for exclusive updates, drops, and perks!"
+    }
+  }
+}
